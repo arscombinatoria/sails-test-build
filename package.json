@@ -17,7 +17,7 @@
     "@testing-library/dom": "^10.4.2",
     "@vitest/coverage-v8": "^5.1.2",
     "coverage-badges-cli": "^2.2.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "globals": "^17.15.0",
     "jsdom": "^31.1.0",
     "supertest": "^7.3.2",
